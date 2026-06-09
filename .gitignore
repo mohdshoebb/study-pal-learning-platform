@@ -1,0 +1,10 @@
+instance/
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+.env
+venv/
+env/
