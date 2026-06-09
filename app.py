@@ -19,7 +19,7 @@ db = SQLAlchemy(app)
 jwt = JWTManager(app)
 CORS(app)
 
-# ===================== DATABASE MODELS =====================
+# ===================== DATABASE MODELS
 
 class User(db.Model):
     id = db.Column(db.Integer, primary_key=True)
@@ -64,7 +64,7 @@ class Progress(db.Model):
     last_accessed = db.Column(db.DateTime, default=datetime.utcnow)
     course = db.relationship('Course', backref='progress_records')
 
-# ===================== AUTHENTICATION ROUTES =====================
+# ===================== AUTHENTICATION ROUTES 
 
 @app.route('/api/auth/register', methods=['POST'])
 def register():
@@ -120,7 +120,7 @@ def login():
         }
     }), 200
 
-# ===================== COURSE ROUTES =====================
+# ===================== COURSE ROUTES 
 
 @app.route('/api/courses', methods=['GET'])
 def get_courses():
